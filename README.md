@@ -1,10 +1,18 @@
-<h1>Hi 👋, I'm Tony</h1>
+# Hi, I'm Tony
 
-#### A Lead Full-Stack Developer with a pashion for new technologies 🖥️
-Lead Full-Stack Developer at [Broadview Group](https://broadviewgroup.com?ref=github-askurat);<br>
+I lead development at [Broadview Group](https://broadviewgroup.com?ref=github-askurat), a commodity trading firm. I've been writing software for 13 years and managing engineers since 2022. Before Broadview, I ran a team of 25 at Charter Communications.
 
-- ⚙️ I use daily: `.tsx`, `.ts`, `.html`, `.css`
-- 💅 Designed multiple enterprise applications using ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)![Apollo GraphQL](https://img.shields.io/badge/Apollo-tan?style=for-the-badge&logo=apollographql&logoColor=white)
+I ship features by directing AI coding agents. I write the plan, Claude Code or Codex writes the code and tests, and the other one reviews it. I run the app and read the diff before I merge.
 
+## What I work on
 
-- 💬 `ping` me about **design**, **branding**, **react**, **development**, **graphql**
+- **Trading and risk platform.** The firm's main app for risk, margin, positions, and P&L. It runs on Django and PostgreSQL with a React and TanStack front end.
+- **Pricing and trade analysis.** A Python, Polars, and Rust engine that prices commodity options and backtests spread trades. I made its trade scoring 30× faster.
+- **AI tools for the engineering team.** Shared skills, plugins, and MCP servers for Claude Code and Codex, with a one-command setup for macOS and Windows.
+- **Data jobs and deploys.** Prefect on AWS for scheduled jobs, and GitHub Actions, Playwright, and Sentry for testing and monitoring.
+
+Most of this code is in private repos, so my contribution graph shows the counts but not the code.
+
+## Find me
+
+[Resume](https://tony.skur.at) · [LinkedIn](https://www.linkedin.com/in/tony-skurat) · [X](https://x.com/tarukst)
