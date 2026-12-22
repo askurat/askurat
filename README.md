@@ -1,3 +1,10 @@
+<a href="https://tony.skur.at">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <img src="banner-light.svg" width="730" alt="Tony Skurat, Lead Developer, drawn as an open GitHub pull request where all checks have passed. Links to my resume.">
+  </picture>
+</a>
+
 # Hi, I'm Tony
 
 I lead development at [Broadview Group](https://broadviewgroup.com?ref=github-askurat), a commodity trading firm. I've been writing software for 13 years and managing engineers since 2022. Before Broadview, I ran a team of 25 at Charter Communications.
